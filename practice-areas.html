@@ -1,0 +1,1478 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description"
+        content="CorePath Law Practice Areas - Corporate Law Support, Contracts & Agreements, and Regulatory Compliance." />
+    <title>CorePath Law | Practice Areas</title>
+    <style>
+        :root {
+            --navy: #0b1f3b;
+            --navy-2: #12335f;
+            --blue: #2f63b8;
+            --gold: #c9a24d;
+
+            --bg: #f6f8fc;
+            --surface: #ffffff;
+            --card: #ffffff;
+
+            --text: #0b1f3b;
+            --muted: rgba(11, 31, 59, .72);
+
+            --line: rgba(11, 31, 59, .12);
+            --shadow: 0 14px 34px rgba(11, 31, 59, .10);
+
+            --container: 1400px;
+            --gutter: 0px;
+            --sectionY: clamp(26px, 3.5vw, 46px);
+
+            --r-lg: 18px;
+            --r-md: 14px;
+
+            --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+            --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--font);
+            color: var(--text);
+            background:
+                radial-gradient(1000px 520px at 15% 0%, rgba(47, 99, 184, .10), transparent 60%),
+                radial-gradient(900px 520px at 90% 18%, rgba(201, 162, 77, .14), transparent 62%),
+                var(--bg);
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        p {
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        li {
+            margin: 6px 0;
+        }
+
+        .container {
+            max-width: var(--container);
+            margin: 0 auto;
+            padding: 0 var(--gutter);
+        }
+
+        .edge {
+            width: 100%;
+            padding-left: 0;
+            padding-right: 0;
+        }
+
+        .edge>.container {
+            padding-left: clamp(12px, 2.2vw, 22px);
+            padding-right: clamp(12px, 2.2vw, 22px);
+        }
+
+        .section {
+            padding: var(--sectionY) 0;
+        }
+
+        .section--tint {
+            background: linear-gradient(180deg, rgba(47, 99, 184, .06), transparent 62%);
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .skip-link {
+            position: absolute;
+            left: -999px;
+            top: 10px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            padding: 10px 12px;
+            border-radius: 12px;
+            z-index: 9999;
+            box-shadow: var(--shadow);
+        }
+
+        .skip-link:focus {
+            left: 12px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 12px;
+            letter-spacing: .14em;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin: 0 0 10px 0;
+        }
+
+        .h1 {
+            font-size: clamp(34px, 4.4vw, 56px);
+            line-height: 1.06;
+            letter-spacing: -0.02em;
+            margin: 0 0 12px 0;
+            color: var(--navy);
+        }
+
+        .h2 {
+            font-size: clamp(24px, 3vw, 40px);
+            line-height: 1.16;
+            margin: 0 0 10px 0;
+            color: var(--navy);
+        }
+
+        .h3 {
+            font-size: 18px;
+            line-height: 1.28;
+            margin: 0 0 8px 0;
+            color: var(--navy);
+        }
+
+        .lead {
+            font-size: 16px;
+            color: var(--muted);
+            margin: 0;
+        }
+
+        .muted {
+            color: var(--muted);
+        }
+
+        .small {
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(246, 248, 252, .86);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 76px;
+            gap: 12px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 240px;
+        }
+
+        .brand-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-logo {
+            height: 34px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .nav-list {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 10px 12px;
+            border-radius: 12px;
+            font-weight: 750;
+            font-size: 14px;
+            color: rgba(11, 31, 59, .92);
+        }
+
+        .nav-link:hover,
+        .nav-link[aria-current="page"] {
+            background: rgba(47, 99, 184, .06);
+        }
+
+        .nav-link--button {
+            border: 0;
+            background: transparent;
+            cursor: pointer;
+            font: inherit;
+        }
+
+        .chev {
+            width: 10px;
+            height: 10px;
+            display: inline-block;
+            border-right: 2px solid rgba(11, 31, 59, .55);
+            border-bottom: 2px solid rgba(11, 31, 59, .55);
+            transform: rotate(45deg);
+            margin-top: -2px;
+        }
+
+        .dropdown {
+            position: absolute;
+            top: calc(100% + 10px);
+            left: 0;
+            min-width: 280px;
+            padding: 10px;
+            margin: 0;
+            list-style: none;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            box-shadow: var(--shadow);
+            display: none;
+        }
+
+        .dropdown-link {
+            display: block;
+            padding: 10px 10px;
+            border-radius: 10px;
+            font-size: 14px;
+            color: rgba(11, 31, 59, .92);
+            font-weight: 650;
+        }
+
+        .dropdown-link:hover {
+            background: rgba(47, 99, 184, .06);
+        }
+
+        @media (min-width: 981px) {
+            .nav-item--has-dropdown:hover .dropdown {
+                display: block;
+            }
+        }
+
+        .nav-toggle {
+            display: none;
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            border: 1px solid var(--line);
+            background: var(--surface);
+            cursor: pointer;
+        }
+
+        .nav-toggle-icon {
+            width: 18px;
+            height: 2px;
+            background: rgba(11, 31, 59, .92);
+            display: block;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .nav-toggle-icon::before,
+        .nav-toggle-icon::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            width: 18px;
+            height: 2px;
+            background: rgba(11, 31, 59, .92);
+        }
+
+        .nav-toggle-icon::before {
+            top: -6px;
+        }
+
+        .nav-toggle-icon::after {
+            top: 6px;
+        }
+
+        @media (max-width: 980px) {
+            .nav-toggle {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .nav {
+                position: absolute;
+                left: 0;
+                right: 0;
+                top: 76px;
+                padding: 12px clamp(12px, 2.2vw, 22px) 14px clamp(12px, 2.2vw, 22px);
+                background: rgba(246, 248, 252, .98);
+                border-bottom: 1px solid var(--line);
+                display: none;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 12px;
+            }
+
+            .nav.is-open {
+                display: flex;
+            }
+
+            .nav-list {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .nav-link {
+                width: 100%;
+            }
+
+            .dropdown {
+                position: static;
+                display: none;
+                box-shadow: none;
+                margin-top: 6px;
+            }
+
+            .dropdown.is-open {
+                display: block;
+            }
+
+            .nav-cta {
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px 14px;
+            border-radius: 14px;
+            border: 1px solid var(--line);
+            font-weight: 850;
+            font-size: 14px;
+            cursor: pointer;
+            white-space: nowrap;
+            line-height: 1;
+            transition: transform .22s ease, box-shadow .22s ease, background-color .22s ease, border-color .22s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 24px rgba(11, 31, 59, .10);
+        }
+
+        .btn-primary {
+            background: #0c2449;
+            border-color: rgba(11, 31, 59, .10);
+            color: #ffffff;
+        }
+
+        .btn-ghost {
+            background: var(--surface);
+            color: rgba(11, 31, 59, .92);
+        }
+
+        .btn-block {
+            width: 100%;
+        }
+
+        .btn-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 1.35em;
+            height: 1.35em;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, .28);
+            font-family: var(--mono);
+            font-weight: 900;
+            font-size: 12px;
+            transform: translateY(.5px);
+        }
+
+        .btn-mail {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-icon-mail {
+            width: 16px;
+            height: 16px;
+            display: inline-block;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='white' viewBox='0 0 24 24'%3E%3Cpath d='M2 4h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 2v.01L12 13 22 6.01V6H2zm20 2.236-9.447 6.684a1 1 0 0 1-1.106 0L2 8.236V18h20V8.236z'/%3E%3C/svg%3E") no-repeat center;
+            background-size: contain;
+        }
+
+        .btn-ghost .btn-icon {
+            border-color: rgba(11, 31, 59, .18);
+            color: rgba(11, 31, 59, .88);
+        }
+
+        .btn-primary .btn-icon {
+            color: #fff;
+        }
+
+        .hero {
+            padding-top: 0;
+        }
+
+        .practice-hero {
+            position: relative;
+            min-height: clamp(440px, 62vh, 640px);
+            overflow: hidden;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .practice-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(90deg, rgba(246, 248, 252, .95) 0%, rgba(246, 248, 252, .84) 38%, rgba(246, 248, 252, .44) 100%),
+                url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+            transform: scale(1.02);
+        }
+
+        .practice-hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(900px 520px at 10% 12%, rgba(47, 99, 184, .10), transparent 58%),
+                radial-gradient(900px 520px at 88% 18%, rgba(201, 162, 77, .16), transparent 60%);
+            pointer-events: none;
+        }
+
+        .practice-hero-inner {
+            position: relative;
+            z-index: 1;
+            padding: clamp(70px, 10vw, 110px) 0;
+        }
+
+        .practice-hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.1fr) minmax(280px, .75fr);
+            gap: clamp(18px, 3vw, 34px);
+            align-items: end;
+        }
+
+        .hero-kicker {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 8px 10px;
+            border-radius: 999px;
+            border: 1px solid var(--line);
+            background: rgba(47, 99, 184, .05);
+            font-size: 12px;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            color: rgba(11, 31, 59, .86);
+            font-weight: 800;
+        }
+
+        .hero-subline {
+            font-size: 14px;
+            color: rgba(201, 162, 77, .98);
+            letter-spacing: .08em;
+            font-weight: 900;
+            margin: 0 0 12px 0;
+            text-transform: uppercase;
+        }
+
+        .hero-card {
+            background: rgba(255, 255, 255, .8);
+            border: 1px solid rgba(11, 31, 59, .10);
+            border-radius: 18px;
+            padding: 18px;
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-highlights {
+            display: grid;
+            gap: 10px;
+        }
+
+        .hero-highlight {
+            display: grid;
+            grid-template-columns: 40px 1fr;
+            gap: 12px;
+            align-items: start;
+        }
+
+        .icon-badge {
+            width: 38px;
+            height: 38px;
+            border-radius: 12px;
+            display: grid;
+            place-items: center;
+            font-weight: 950;
+            font-size: 12px;
+            letter-spacing: .1em;
+            color: #ffffff;
+            background: linear-gradient(135deg, rgba(47, 99, 184, .98), rgba(18, 51, 95, .98));
+            border: 1px solid rgba(11, 31, 59, .10);
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: var(--r-lg);
+            padding: 16px;
+            box-shadow: 0 10px 22px rgba(11, 31, 59, .06);
+        }
+
+        .practice-shell {
+            display: grid;
+            grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+            gap: clamp(18px, 2.6vw, 30px);
+            align-items: start;
+        }
+
+        .practice-sidebar {
+            position: sticky;
+            top: 100px;
+            display: grid;
+            gap: 18px;
+        }
+
+        .practice-nav {
+            display: grid;
+            gap: 10px;
+        }
+
+        .practice-tab {
+            width: 100%;
+            text-align: left;
+            display: grid;
+            gap: 4px;
+            padding: 14px 14px;
+            border-radius: 16px;
+            border: 1px solid rgba(11, 31, 59, .10);
+            background: linear-gradient(180deg, rgba(255, 255, 255, .96), rgba(255, 255, 255, .90));
+            color: rgba(11, 31, 59, .92);
+            cursor: pointer;
+            transition: transform .22s ease, border-color .22s ease, background-color .22s ease, box-shadow .22s ease;
+        }
+
+        .practice-tab:hover,
+        .practice-tab:focus-visible {
+            transform: translateY(-2px);
+            border-color: rgba(47, 99, 184, .28);
+            box-shadow: 0 12px 24px rgba(11, 31, 59, .08);
+            outline: none;
+        }
+
+        .practice-tab[aria-selected="true"] {
+            background: linear-gradient(135deg, rgba(18, 51, 95, .98), rgba(47, 99, 184, .92));
+            color: #fff;
+            border-color: transparent;
+            box-shadow: 0 16px 28px rgba(11, 31, 59, .16);
+        }
+
+        .practice-tab[aria-selected="true"] .practice-tab-text,
+        .practice-tab[aria-selected="true"] .practice-tab-sub {
+            color: rgba(255, 255, 255, .92);
+        }
+
+        .practice-tab-text {
+            font-weight: 850;
+            font-size: 15px;
+        }
+
+        .practice-tab-sub {
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .form {
+            padding: 16px;
+        }
+
+        .form-row {
+            display: grid;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        .label {
+            font-weight: 900;
+            font-size: 14px;
+            color: rgba(11, 31, 59, .92);
+        }
+
+        .input,
+        .textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 14px;
+            border: 1px solid rgba(11, 31, 59, .14);
+            background: #ffffff;
+            color: rgba(11, 31, 59, .92);
+            transition: border-color .2s ease, box-shadow .2s ease;
+        }
+
+        .input:focus,
+        .textarea:focus {
+            outline: none;
+            border-color: rgba(47, 99, 184, .44);
+            box-shadow: 0 0 0 4px rgba(47, 99, 184, .10);
+        }
+
+        .practice-panels {
+            position: relative;
+            min-height: 720px;
+        }
+
+        .practice-panel {
+            display: none;
+            opacity: 0;
+            transform: translateY(14px);
+        }
+
+        .practice-panel.is-active {
+            display: block;
+            animation: panelIn .45s ease forwards;
+        }
+
+        @keyframes panelIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .practice-panel .card {
+            padding: clamp(18px, 2.5vw, 28px);
+        }
+
+        .panel-header {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(260px, 360px);
+            gap: 18px;
+            align-items: start;
+            margin-bottom: 22px;
+        }
+
+        .panel-media {
+            border-radius: 18px;
+            overflow: hidden;
+            border: 1px solid var(--line);
+            box-shadow: 0 10px 22px rgba(11, 31, 59, .06);
+            background: rgba(47, 99, 184, .04);
+        }
+
+        .panel-media img {
+            width: 100%;
+            height: 100%;
+            min-height: 220px;
+            object-fit: cover;
+        }
+
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin: 18px 0 22px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .feature-item {
+            display: grid;
+            grid-template-columns: 18px 1fr;
+            gap: 10px;
+            align-items: start;
+            padding: 14px;
+            border-radius: 16px;
+            border: 1px solid rgba(11, 31, 59, .08);
+            background: linear-gradient(180deg, rgba(47, 99, 184, .04), rgba(255, 255, 255, .92));
+        }
+
+        .feature-check {
+            width: 18px;
+            height: 18px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, rgba(47, 99, 184, .98), rgba(18, 51, 95, .98));
+            position: relative;
+            margin-top: 2px;
+        }
+
+        .feature-check::before {
+            content: "";
+            position: absolute;
+            left: 6px;
+            top: 3px;
+            width: 4px;
+            height: 8px;
+            border-right: 2px solid #fff;
+            border-bottom: 2px solid #fff;
+            transform: rotate(45deg);
+        }
+
+        .panel-cta {
+            margin-top: 24px;
+            padding-top: 20px;
+            border-top: 1px solid var(--line);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .panel-cta-copy {
+            display: grid;
+            gap: 6px;
+        }
+
+        .section-reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity .65s ease, transform .65s ease;
+        }
+
+        .section-reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .site-footer {
+            border-top: 1px solid var(--line);
+            padding: 20px 0 18px 0;
+            background: #ffffff;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            gap: 16px;
+            align-items: start;
+        }
+
+        .footer-left {
+            display: grid;
+            gap: 12px;
+        }
+
+        .footer-brand-row {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+
+        .footer-logo {
+            height: 34px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .footer-center {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .powered {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: rgba(11, 31, 59, .72);
+            font-size: 12px;
+            font-weight: 800;
+            white-space: nowrap;
+        }
+
+        .powered img {
+            height: 56px;
+            width: auto;
+            opacity: .95;
+        }
+
+        .footer-right {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .footer-links {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .footer-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: rgba(11, 31, 59, .92);
+        }
+
+        .footer-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: grid;
+        }
+
+        .footer-list a {
+            color: rgba(11, 31, 59, .82);
+            font-size: 12px;
+        }
+
+        .footer-list li {
+            margin: 1px;
+        }
+
+        .btn-dropdown {
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 1100px) {
+
+            .panel-header,
+            .practice-hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-list {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 980px) {
+            .practice-shell {
+                grid-template-columns: 1fr;
+            }
+
+            .practice-sidebar {
+                position: static;
+            }
+
+            .practice-nav {
+                grid-template-columns: 1fr;
+            }
+
+            .practice-panels {
+                min-height: auto;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            .footer-center,
+            .footer-right {
+                justify-content: flex-start;
+            }
+        }
+
+        @media (max-width: 740px) {
+            .footer-links {
+                grid-template-columns: 1fr;
+            }
+
+            .panel-cta {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+        
+.nav-item--has-dropdown {
+    position: relative;
+}
+
+.dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: none;
+    min-width: 260px;
+    z-index: 1000;
+}
+
+/* Keep dropdown visible while hovering the whole parent */
+.nav-item--has-dropdown:hover .dropdown,
+.nav-item--has-dropdown:focus-within .dropdown {
+    display: block;
+}
+    </style>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header edge" data-header>
+        <div class="container header-inner">
+            <div class="brand">
+                <a class="brand-link" href="/home-page/" aria-label="CorePath Law Home">
+                    <img class="brand-logo"
+                        src="https://corepathlaw.com/wp-content/uploads/2023/11/CP-Law_Color-No-Shadow.png"
+                        alt="CorePath Law logo" />
+                </a>
+            </div>
+
+            <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" data-nav-toggle>
+                <span style="position:absolute;left:-9999px;">Open menu</span>
+                <span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+
+            <nav class="nav" id="primary-nav" aria-label="Primary" data-nav>
+                <ul class="nav-list" role="list">
+                    <li class="nav-item"><a class="nav-link" href="/home-page/">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/about-page/">About</a></li>
+                <li class="nav-item nav-item--has-dropdown" data-dropdown>
+                    <button class="nav-link nav-link--button btn-dropdown" type="button" aria-haspopup="true" aria-expanded="false"
+                        data-dropdown-toggle>
+                        Practice Areas <span class="chev" aria-hidden="true"></span>
+                    </button>
+                
+                    <ul class="dropdown" role="list" aria-label="Practice Areas">
+                        <li><a class="dropdown-link" href="/practice-areas-2/">Contracts and Agreements</a></li>
+                        <li><a class="dropdown-link" href="/practice-areas-2/">Corporate Law Support</a></li>
+                        <li><a class="dropdown-link" href="/practice-areas-2/">Regulatory Compliance</a></li>
+                    </ul>
+                </li>
+                    <li class="nav-item"><a class="nav-link is-current" href="/careers-page/" aria-current="page">Careers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contact-page/">Contact Us</a></li>
+                </ul>
+            
+                <a class="btn btn-primary nav-cta btn-mail" href="#contact">
+                    Send a Message
+                    <span class="btn-icon-mail" aria-hidden="true"></span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section id="home" class="hero practice-hero edge section-reveal">
+            <div class="practice-hero-inner">
+                <div class="container practice-hero-grid">
+                    <div>
+                        <div class="hero-kicker">
+                            <span class="pill">Contracts</span>
+                            <span class="pill">Corporate</span>
+                            <span class="pill">Compliance</span>
+                        </div>
+                        <div class="hero-subline">Practice Areas</div>
+                        <h1 class="h1">Business-first legal support built for clarity, protection, and growth.</h1>
+                        <p class="lead" style="margin-top:10px; max-width: 760px;">
+                            Explore CorePath Law's key practice areas through a structured, responsive experience that
+                            keeps legal guidance clear, actionable, and aligned with the way modern businesses operate.
+                        </p>
+                    </div>
+
+                    <aside class="hero-card" aria-label="Practice area highlights">
+                        <div class="hero-highlights">
+                            <div class="hero-highlight">
+                                <span class="icon-badge" aria-hidden="true">01</span>
+                                <div>
+                                    <h3 class="h3" style="margin:0 0 4px 0;">Strategic Contract Support</h3>
+                                    <p class="muted">Drafting, review, negotiation, and practical risk reduction for
+                                        day-to-day deals.</p>
+                                </div>
+                            </div>
+                            <div class="hero-highlight">
+                                <span class="icon-badge" aria-hidden="true">02</span>
+                                <div>
+                                    <h3 class="h3" style="margin:0 0 4px 0;">Corporate Legal Infrastructure</h3>
+                                    <p class="muted">Governance, formation, founder documentation, and legal support for
+                                        scaling companies.</p>
+                                </div>
+                            </div>
+                            <div class="hero-highlight">
+                                <span class="icon-badge" aria-hidden="true">03</span>
+                                <div>
+                                    <h3 class="h3" style="margin:0 0 4px 0;">Ongoing Compliance Guidance</h3>
+                                    <p class="muted">Practical frameworks to help businesses stay compliant and move
+                                        forward confidently.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section edge section-reveal">
+            <div class="container" style="display:grid; gap: 12px;">
+                <p class="eyebrow">Practice Areas Overview</p>
+                <h2 class="h2">Tailored legal guidance organized around the way your business works.</h2>
+                <p class="lead">
+                    This page combines focused service content, guided navigation, and a direct contact path so visitors
+                    can quickly understand how CorePath Law supports contracts, corporate structure, and compliance
+                    needs.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section--tint edge section-reveal">
+            <div class="container practice-shell">
+                <aside class="practice-sidebar" aria-label="Practice areas navigation and contact form">
+                    <div class="card">
+                        <p class="eyebrow">Practice Areas</p>
+                        <div class="practice-nav" role="tablist" aria-label="Practice area tabs">
+                            <button class="practice-tab" type="button" role="tab" id="tab-corporate"
+                                aria-selected="false" aria-controls="panel-corporate" data-tab="corporate-law-support">
+                                <span class="practice-tab-text">Corporate Law Support</span>
+                                <span class="practice-tab-sub">Formation, governance, and strategic legal
+                                    structure</span>
+                            </button>
+                            <button class="practice-tab" type="button" role="tab" id="tab-contracts"
+                                aria-selected="true" aria-controls="panel-contracts" data-tab="contracts-agreements">
+                                <span class="practice-tab-text">Contracts &amp; Agreements</span>
+                                <span class="practice-tab-sub">Draft, review, negotiate, and protect key business
+                                    deals</span>
+                            </button>
+                            <button class="practice-tab" type="button" role="tab" id="tab-compliance"
+                                aria-selected="false" aria-controls="panel-compliance" data-tab="regulatory-compliance">
+                                <span class="practice-tab-text">Regulatory Compliance</span>
+                                <span class="practice-tab-sub">Reduce risk with practical compliance support</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <form id="contact-form" class="form card" action="#" method="post"
+                        aria-label="How can we help you form">
+                        <p class="eyebrow">Contact Form</p>
+                        <h3 class="h3">How can we help you?</h3>
+
+                        <div class="form-row">
+                            <label class="label" for="sidebar-name">Name</label>
+                            <input class="input" id="sidebar-name" name="name" type="text" autocomplete="name"
+                                placeholder="Your name" />
+                        </div>
+
+                        <div class="form-row">
+                            <label class="label" for="sidebar-email">Email Address</label>
+                            <input class="input" id="sidebar-email" name="email" type="email" autocomplete="email"
+                                placeholder="you@company.com" />
+                        </div>
+
+                        <div class="form-row">
+                            <label class="label" for="sidebar-message">Your Message</label>
+                            <textarea class="textarea" id="sidebar-message" name="message" rows="5"
+                                placeholder="Tell us what you need help with"></textarea>
+                        </div>
+
+                        <button class="btn btn-primary btn-block btn-mail" type="button" data-fake-submit>
+                            Send Message
+                            <span class="btn-icon-mail" aria-hidden="true"></span>
+                        </button>
+                    </form>
+                </aside>
+
+                <div class="practice-panels">
+                    <section class="practice-panel is-active" id="contracts-agreements" role="tabpanel"
+                        aria-labelledby="tab-contracts" tabindex="0" data-panel="contracts-agreements">
+                        <div class="card">
+                            <div class="panel-header">
+                                <div>
+                                    <p class="eyebrow">Contracts &amp; Agreements</p>
+                                    <h2 class="h2">Clear. Enforceable. Built to Protect Your Business.</h2>
+                                    <p class="lead">
+                                        At CorePath Law, we don't just review contracts; we make them work for your
+                                        business. Whether you're signing a vendor agreement, hiring key talent, or
+                                        negotiating a strategic partnership, your contracts are the backbone of your
+                                        legal protection and growth.
+                                    </p>
+                                    <p class="muted" style="margin-top:14px;">
+                                        We draft, review, and negotiate contracts with precision and purpose, ensuring
+                                        every clause aligns with your goals, minimizes risk, and avoids ambiguity that
+                                        could cost you later. We focus on plain language where possible so you
+                                        understand exactly what you're signing. No surprises, no hidden risks.
+                                    </p>
+                                </div>
+                                <div class="panel-media">
+                                    <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=80"
+                                        alt="Professionals reviewing and signing business contracts" loading="lazy"
+                                        decoding="async" />
+                                </div>
+                            </div>
+
+                            <h3 class="h3">We Handle</h3>
+                            <ul class="feature-list">
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Vendor and supplier agreements</span></li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Client and service contracts</span></li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Employment and independent contractor
+                                        agreements</span></li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>NDAs and confidentiality agreements</span></li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Partnership and collaboration agreements</span>
+                                </li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>SaaS, licensing, and IP-related contracts</span>
+                                </li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Custom agreements tailored to your business
+                                        model</span></li>
+                            </ul>
+
+                            <p class="muted">
+                                Whether you need a one-time review or a full overhaul of your contract templates, we
+                                bring legal clarity and strategic insight to every deal. We don't just spot red flags;
+                                we help you move forward with confidence.
+                            </p>
+
+                            <div class="panel-cta">
+                                <div class="panel-cta-copy">
+                                    <strong>Contact us today for a free case evaluation</strong>
+                                    <span class="muted">Get practical legal support for agreements that shape your
+                                        business.</span>
+                                </div>
+                                <a class="btn btn-primary" href="#contact-form">Free Consultation <span class="btn-icon"
+                                        aria-hidden="true">→</span></a>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="practice-panel" id="corporate-law-support" role="tabpanel"
+                        aria-labelledby="tab-corporate" tabindex="0" data-panel="corporate-law-support">
+                        <div class="card">
+                            <div class="panel-header">
+                                <div>
+                                    <p class="eyebrow">Corporate Law Support</p>
+                                    <h2 class="h2">Build Your Business on a Strong Legal Foundation.</h2>
+                                    <p class="lead">
+                                        Whether you're launching a startup or managing a growing company, having the
+                                        right legal structure and governance in place is essential. At CorePath Law, we
+                                        help businesses stay legally sound, investor-ready, and positioned for long-term
+                                        success.
+                                    </p>
+                                    <p class="muted" style="margin-top:14px;">
+                                        We offer practical corporate law support tailored to your stage and strategy.
+                                        From entity formation and founder agreements to cap table management and board
+                                        governance, we ensure your legal infrastructure supports your business goals at
+                                        every phase.
+                                    </p>
+                                </div>
+                                <div class="panel-media">
+                                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
+                                        alt="Corporate leadership team in a strategic business meeting" loading="lazy"
+                                        decoding="async" />
+                                </div>
+                            </div>
+
+                            <h3 class="h3">We Support</h3>
+                            <ul class="feature-list">
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Business formation and incorporation</span></li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Founder and shareholder agreements</span></li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Corporate governance and compliance</span></li>
+                                <li class="feature-item"><span class="feature-check" aria-hidden="true"></span><span>Cap
+                                        table structure and equity planning</span></li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Operating agreements and bylaws</span></li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Mergers, acquisitions, and
+                                        reorganizations</span></li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Ongoing outside general counsel services</span>
+                                </li>
+                            </ul>
+
+                            <p class="muted">
+                                Our approach is responsive, strategic, and built around your needs. You get clear legal
+                                guidance without unnecessary complexity, so you can focus on growing your business with
+                                confidence.
+                            </p>
+
+                            <div class="panel-cta">
+                                <div class="panel-cta-copy">
+                                    <strong>Contact us today for a free case evaluation</strong>
+                                    <span class="muted">Build the legal structure your company needs to scale with
+                                        confidence.</span>
+                                </div>
+                                <a class="btn btn-primary" href="#contact-form">Free Consultation <span class="btn-icon"
+                                        aria-hidden="true">→</span></a>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="practice-panel" id="regulatory-compliance" role="tabpanel"
+                        aria-labelledby="tab-compliance" tabindex="0" data-panel="regulatory-compliance">
+                        <div class="card">
+                            <div class="panel-header">
+                                <div>
+                                    <p class="eyebrow">Regulatory Compliance</p>
+                                    <h2 class="h2">Stay Ahead of Risk. Stay Focused on Growth.</h2>
+                                    <p class="lead">
+                                        Regulatory compliance isn't just about avoiding fines. It's about building a
+                                        business that can grow confidently in a complex legal environment. At CorePath
+                                        Law, we help companies identify their obligations, develop practical compliance
+                                        strategies, and avoid legal missteps before they happen.
+                                    </p>
+                                    <p class="muted" style="margin-top:14px;">
+                                        From data privacy and employment regulations to industry-specific rules, we
+                                        translate legal complexity into clear, actionable steps that fit your operations
+                                        and stage of growth.
+                                    </p>
+                                </div>
+                                <div class="panel-media">
+                                    <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=80"
+                                        alt="Professionals reviewing regulatory and compliance documents" loading="lazy"
+                                        decoding="async" />
+                                </div>
+                            </div>
+
+                            <h3 class="h3">We Help With</h3>
+                            <ul class="feature-list">
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Data privacy compliance including GDPR and
+                                        CCPA</span></li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Employment and contractor classification</span>
+                                </li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Marketing and advertising compliance</span></li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Industry-specific regulatory requirements</span>
+                                </li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Internal policy development and training</span>
+                                </li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Risk audits and compliance assessments</span>
+                                </li>
+                                <li class="feature-item"><span class="feature-check"
+                                        aria-hidden="true"></span><span>Ongoing compliance strategy and support</span>
+                                </li>
+                            </ul>
+
+                            <p class="muted">
+                                Whether you're navigating new regulations, expanding into new markets, or preparing for
+                                due diligence, we provide the clarity and legal guidance you need to stay compliant and
+                                move forward with confidence.
+                            </p>
+
+                            <div class="panel-cta">
+                                <div class="panel-cta-copy">
+                                    <strong>Contact us today for a free case evaluation</strong>
+                                    <span class="muted">Turn complex regulatory obligations into clear next steps for
+                                        your team.</span>
+                                </div>
+                                <a class="btn btn-primary" href="#contact-form">Free Consultation <span class="btn-icon"
+                                        aria-hidden="true">→</span></a>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+ 
+       
+
+
+        <footer class="site-footer edge">
+            <div class="container footer-grid">
+                <div class="footer-left">
+                    <div class="footer-brand-row">
+                        <div class="small">
+                            <img class="footer-logo"
+                                src="https://corepathlaw.com/wp-content/uploads/2023/11/CP-Law_Color-No-Shadow.png"
+                                alt="CorePath Law logo" />
+                            © 2025 CorePath Law, All Rights Reserved. | <a href="#" aria-disabled="true">Privacy
+                                Policy</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-center">
+                    <div class="powered" aria-label="Powered by OmniSmartMedia">
+                        <span>Powered by:</span>
+                        <img src="https://924group.com/wp-content/uploads/2025/12/OMS-logo-TM.png"
+                            alt="OmniSmartMedia logo" loading="lazy" decoding="async" />
+                    </div>
+                </div>
+
+                <div class="footer-right" aria-label="Footer navigation">
+                    <div class="footer-links">
+                        <div>
+                            <div class="footer-title">Practice Areas</div>
+                            <ul class="footer-list" role="list">
+                                <li><a href="#contracts-agreements">Contracts and Agreements</a></li>
+                                <li><a href="#corporate-law-support">Corporate Law Support</a></li>
+                                <li><a href="#regulatory-compliance">Regulatory Compliance</a></li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <div class="footer-title">Company</div>
+                            <ul class="footer-list" role="list">
+                                <li><a href="/home-page/">Home</a></li>
+                                <li><a href="/about-page/>About</a></li>
+                                <li><a href="/careers-page/">Careers</a></li>
+                                <li><a href="/contact-page/">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        (function () {
+            const nav = document.querySelector("[data-nav]");
+            const toggle = document.querySelector("[data-nav-toggle]");
+            const dropdownHost = document.querySelector("[data-dropdown]");
+            const dropdownToggle = document.querySelector("[data-dropdown-toggle]");
+            const dropdownMenu = dropdownHost ? dropdownHost.querySelector(".dropdown") : null;
+
+            if (toggle && nav) {
+                toggle.addEventListener("click", () => {
+                    const isOpen = nav.classList.toggle("is-open");
+                    toggle.setAttribute("aria-expanded", String(isOpen));
+                });
+
+                nav.addEventListener("click", (e) => {
+                    const t = e.target;
+                    if (!t) return;
+                    const isLink = t.matches("a.nav-link, a.dropdown-link, a.btn");
+                    if (isLink && nav.classList.contains("is-open")) {
+                        nav.classList.remove("is-open");
+                        toggle.setAttribute("aria-expanded", "false");
+                    }
+                });
+            }
+
+            if (dropdownToggle && dropdownMenu) {
+                dropdownToggle.addEventListener("click", () => {
+                    const isMobile = window.matchMedia("(max-width: 980px)").matches;
+                    if (!isMobile) return;
+                    const isOpen = dropdownMenu.classList.toggle("is-open");
+                    dropdownToggle.setAttribute("aria-expanded", String(isOpen));
+                });
+
+                window.addEventListener("resize", () => {
+                    const isMobile = window.matchMedia("(max-width: 980px)").matches;
+                    if (!isMobile && dropdownMenu.classList.contains("is-open")) {
+                        dropdownMenu.classList.remove("is-open");
+                        dropdownToggle.setAttribute("aria-expanded", "false");
+                    }
+                });
+            }
+
+            const fakeSubmit = document.querySelector("[data-fake-submit]");
+            if (fakeSubmit) {
+                fakeSubmit.addEventListener("click", () => {
+                    fakeSubmit.childNodes[0].textContent = "Message Ready to Send ";
+                    fakeSubmit.setAttribute("aria-disabled", "true");
+                });
+            }
+
+            const tabs = Array.from(document.querySelectorAll("[data-tab]"));
+            const panels = Array.from(document.querySelectorAll("[data-panel]"));
+
+            function setActivePanel(panelId, focusPanel) {
+                tabs.forEach((tab) => {
+                    const isActive = tab.getAttribute("data-tab") === panelId;
+                    tab.setAttribute("aria-selected", String(isActive));
+                    tab.setAttribute("tabindex", isActive ? "0" : "-1");
+                });
+
+                panels.forEach((panel) => {
+                    const isActive = panel.getAttribute("data-panel") === panelId;
+                    panel.classList.toggle("is-active", isActive);
+                    if (isActive && focusPanel) panel.focus();
+                });
+            }
+
+            tabs.forEach((tab, index) => {
+                tab.addEventListener("click", () => setActivePanel(tab.getAttribute("data-tab"), false));
+                tab.addEventListener("keydown", (e) => {
+                    if (!["ArrowDown", "ArrowUp", "Home", "End"].includes(e.key)) return;
+                    e.preventDefault();
+                    let nextIndex = index;
+                    if (e.key === "ArrowDown") nextIndex = (index + 1) % tabs.length;
+                    if (e.key === "ArrowUp") nextIndex = (index - 1 + tabs.length) % tabs.length;
+                    if (e.key === "Home") nextIndex = 0;
+                    if (e.key === "End") nextIndex = tabs.length - 1;
+                    tabs[nextIndex].focus();
+                    setActivePanel(tabs[nextIndex].getAttribute("data-tab"), false);
+                });
+            });
+
+            const revealItems = document.querySelectorAll(".section-reveal");
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            revealItems.forEach((item) => revealObserver.observe(item));
+        })();
+    </script>
+</body>
+
+</html>

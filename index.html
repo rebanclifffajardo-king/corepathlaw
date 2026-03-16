@@ -1,0 +1,1670 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description"
+        content="CorePath Law - Corporate Law Support, Contracts & Agreements, Regulatory Compliance." />
+    <title>CorePath Law | Corporate Counsel</title>
+
+    <style>
+        :root {
+            --navy: #0b1f3b;
+            --navy-2: #12335f;
+            --blue: #2f63b8;
+            --gold: #c9a24d;
+
+            --bg: #f6f8fc;
+            --surface: #ffffff;
+            --card: #ffffff;
+
+            --text: #0b1f3b;
+            --muted: rgba(11, 31, 59, .72);
+
+            --line: rgba(11, 31, 59, .12);
+            --shadow: 0 14px 34px rgba(11, 31, 59, .10);
+
+            --container: 1400px;
+            --gutter: 0px;
+            --sectionY: clamp(26px, 3.5vw, 46px);
+
+            --r-lg: 18px;
+            --r-md: 14px;
+
+            --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+            --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--font) !important;
+            color: var(--text);
+            background:
+                radial-gradient(1000px 520px at 15% 0%, rgba(47, 99, 184, .10), transparent 60%),
+                radial-gradient(900px 520px at 90% 18%, rgba(201, 162, 77, .14), transparent 62%),
+                var(--bg);
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        p {
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        li {
+            margin: 6px 0;
+        }
+
+        .container {
+            max-width: var(--container);
+            margin: 0 auto;
+            padding: 0 var(--gutter);
+        }
+
+        .edge {
+            width: 100%;
+            padding-left: 0;
+            padding-right: 0;
+        }
+
+        .edge>.container {
+            padding-left: clamp(12px, 2.2vw, 22px);
+            padding-right: clamp(12px, 2.2vw, 22px);
+        }
+
+        .section {
+            padding: var(--sectionY) 0;
+        }
+
+        .section--tint {
+            background: linear-gradient(180deg, rgba(47, 99, 184, .06), transparent 62%);
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .skip-link {
+            position: absolute;
+            left: -999px;
+            top: 10px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            padding: 10px 12px;
+            border-radius: 12px;
+            z-index: 9999;
+            box-shadow: var(--shadow);
+        }
+
+        .skip-link:focus {
+            left: 12px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 12px;
+            letter-spacing: .14em;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin: 0 0 10px 0;
+        }
+
+        .client-feedback {
+            color: white;
+        }
+
+        .h1 {
+            font-size: clamp(34px, 4.4vw, 56px);
+            line-height: 1.06;
+            letter-spacing: -0.02em;
+            margin: 0 0 12px 0;
+            color: var(--navy);
+            font-weight:bold;
+        }
+
+        .h2 {
+            font-size: clamp(24px, 3.0vw, 40px);
+            line-height: 1.16;
+            margin: 0 0 10px 0;
+            color: var(--navy);
+            font-weight:bold;
+        }
+
+        .h3 {
+            font-size: 18px;
+            line-height: 1.28;
+            margin: 0 0 8px 0;
+            color: var(--navy);
+            font-weight:bold;
+        }
+
+        .lead {
+            font-size: 16px;
+            color: var(--muted);
+            margin: 0;
+        }
+
+        .muted {
+            color: var(--muted);
+        }
+
+        .small {
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(246, 248, 252, .86);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 76px;
+            gap: 12px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 240px;
+        }
+
+        .brand-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-logo {
+            height: 34px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .brand-name {
+            font-weight: 900;
+            letter-spacing: .01em;
+            color: var(--navy);
+            font-size: 14px;
+            line-height: 1.1;
+        }
+
+        .brand-tag {
+            font-size: 12px;
+            color: var(--muted);
+            line-height: 1.2;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .nav-list {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 10px 12px;
+            border-radius: 12px;
+            font-weight: 750;
+            font-size: 14px;
+            color: rgba(11, 31, 59, .92);
+        }
+
+        .nav-link:hover {
+            background: rgba(47, 99, 184, .06);
+        }
+
+        .nav-link--button {
+            border: 0;
+            background: transparent;
+            cursor: pointer;
+            font: inherit;
+        }
+
+        .chev {
+            width: 10px;
+            height: 10px;
+            display: inline-block;
+            border-right: 2px solid rgba(11, 31, 59, .55);
+            border-bottom: 2px solid rgba(11, 31, 59, .55);
+            transform: rotate(45deg);
+            margin-top: -2px;
+        }
+
+        .dropdown {
+            position: absolute;
+            top: calc(100% + 10px);
+            left: 0;
+            min-width: 280px;
+            padding: 10px;
+            margin: 0;
+            list-style: none;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            box-shadow: var(--shadow);
+            display: none;
+        }
+
+        .dropdown-link {
+            display: block;
+            padding: 10px 10px;
+            border-radius: 10px;
+            font-size: 14px;
+            color: rgba(11, 31, 59, .92);
+            font-weight: 650;
+        }
+
+        .dropdown-link:hover {
+            background: rgba(47, 99, 184, .06);
+        }
+
+        @media (min-width: 981px) {
+            .nav-item--has-dropdown:hover .dropdown {
+                display: block;
+            }
+        }
+
+        .nav-toggle {
+            display: none;
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            border: 1px solid var(--line);
+            background: var(--surface);
+            cursor: pointer;
+        }
+
+        .nav-toggle-icon {
+            width: 18px;
+            height: 2px;
+            background: rgba(11, 31, 59, .92);
+            display: block;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .nav-toggle-icon::before,
+        .nav-toggle-icon::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            width: 18px;
+            height: 2px;
+            background: rgba(11, 31, 59, .92);
+        }
+
+        .nav-toggle-icon::before {
+            top: -6px;
+        }
+
+        .nav-toggle-icon::after {
+            top: 6px;
+        }
+
+        @media (max-width: 980px) {
+            .brand-text {
+                display: none;
+            }
+
+            .nav-toggle {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .nav {
+                position: absolute;
+                left: 0;
+                right: 0;
+                top: 76px;
+                padding: 12px clamp(12px, 2.2vw, 22px) 14px clamp(12px, 2.2vw, 22px);
+                background: rgba(246, 248, 252, .98);
+                border-bottom: 1px solid var(--line);
+                display: none;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 12px;
+            }
+
+            .nav.is-open {
+                display: flex;
+            }
+
+            .nav-list {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .nav-link {
+                width: 100%;
+            }
+
+            .dropdown {
+                position: static;
+                display: none;
+                box-shadow: none;
+                margin-top: 6px;
+            }
+
+            .dropdown.is-open {
+                display: block;
+            }
+
+            .nav-cta {
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px 14px;
+            border-radius: 14px;
+            border: 1px solid var(--line);
+            font-weight: 850;
+            font-size: 14px;
+            cursor: pointer;
+            white-space: nowrap;
+            line-height: 1;
+        }
+
+        .btn-primary {
+            background: #0c2449;
+            border-color: rgba(11, 31, 59, .10);
+            color: #ffffff;
+        }
+
+        .btn-ghost {
+            background: var(--surface);
+            color: rgba(11, 31, 59, .92);
+        }
+
+        .btn-block {
+            width: 100%;
+        }
+
+        .btn-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 1.35em;
+            height: 1.35em;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, .28);
+            font-family: var(--mono);
+            font-weight: 900;
+            font-size: 12px;
+            transform: translateY(0.5px);
+        }
+
+        .btn-mail {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-icon-mail {
+            width: 16px;
+            height: 16px;
+            display: inline-block;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='white' viewBox='0 0 24 24'%3E%3Cpath d='M2 4h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 2v.01L12 13 22 6.01V6H2zm20 2.236-9.447 6.684a1 1 0 0 1-1.106 0L2 8.236V18h20V8.236z'/%3E%3C/svg%3E") no-repeat center;
+            background-size: contain;
+        }
+
+        .btn-ghost .btn-icon {
+            border-color: rgba(11, 31, 59, .18);
+            color: rgba(11, 31, 59, .88);
+        }
+
+        .btn-primary .btn-icon {
+            color: #fff;
+        }
+
+        .hero {
+            padding-top: clamp(14px, 2.4vw, 22px);
+        }
+
+        .hero-carousel {
+            position: relative;
+            padding-top: 0;
+        }
+
+        .hero-carousel-viewport {
+            position: relative;
+            overflow: hidden;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .hero-slide {
+            position: relative;
+            min-height: clamp(520px, 64vh, 760px);
+            display: none;
+        }
+
+        .hero-slide.is-active {
+            display: block;
+        }
+
+        .hero-slide::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: var(--slide-bg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            transform: scale(1.02);
+        }
+
+        .hero-slide::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(90deg, rgba(246, 248, 252, .94) 0%, rgba(246, 248, 252, .76) 42%, rgba(246, 248, 252, .34) 100%),
+                radial-gradient(900px 520px at 15% 15%, rgba(47, 99, 184, .12), transparent 55%),
+                radial-gradient(900px 520px at 80% 20%, rgba(201, 162, 77, .14), transparent 60%);
+        }
+
+        .hero-slide-inner {
+            position: relative;
+            z-index: 1;
+            padding: var(--sectionY) 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr .9fr;
+            gap: clamp(14px, 2.6vw, 30px);
+            align-items: center;
+        }
+
+        @media (max-width: 980px) {
+            .hero-slide::after {
+                background:
+                    linear-gradient(180deg, rgba(246, 248, 252, .92) 0%, rgba(246, 248, 252, .72) 62%, rgba(246, 248, 252, .38) 100%),
+                    radial-gradient(900px 520px at 15% 15%, rgba(47, 99, 184, .12), transparent 55%),
+                    radial-gradient(900px 520px at 80% 20%, rgba(201, 162, 77, .14), transparent 60%);
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .hero-kicker {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 8px 10px;
+            border-radius: 999px;
+            border: 1px solid var(--line);
+            background: rgba(47, 99, 184, .05);
+            font-size: 12px;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            color: rgba(11, 31, 59, .86);
+            font-weight: 800;
+        }
+
+        .hero-subline {
+            font-size: 14px;
+            color: rgba(201, 162, 77, .98);
+            letter-spacing: .08em;
+            font-weight: 900;
+            margin: 0 0 12px 0;
+            text-transform: uppercase;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .media-card {
+            border-radius: var(--r-lg);
+            overflow: hidden;
+            border: 1px solid var(--line);
+            background: var(--surface);
+            box-shadow: var(--shadow);
+        }
+
+        .media-card img {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 4/3;
+            object-fit: cover;
+        }
+
+        .carousel-controls {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .carousel-btn {
+            pointer-events: auto;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 44px;
+            height: 44px;
+            border-radius: 14px;
+            border: 1px solid var(--line);
+            background: rgba(255, 255, 255, .86);
+            backdrop-filter: blur(10px);
+            display: grid;
+            place-items: center;
+            cursor: pointer;
+            box-shadow: 0 14px 34px rgba(11, 31, 59, .10);
+        }
+
+        .carousel-btn:hover {
+            background: rgba(255, 255, 255, .95);
+        }
+
+        .carousel-btn[disabled] {
+            opacity: .55;
+            cursor: not-allowed;
+        }
+
+        .carousel-btn--prev {
+            left: clamp(10px, 2vw, 18px);
+        }
+
+        .carousel-btn--next {
+            right: clamp(10px, 2vw, 18px);
+        }
+
+        .carousel-arrow {
+            width: 10px;
+            height: 10px;
+            border-right: 2px solid rgba(11, 31, 59, .70);
+            border-bottom: 2px solid rgba(11, 31, 59, .70);
+        }
+
+        .carousel-btn--prev .carousel-arrow {
+            transform: rotate(135deg);
+            margin-left: 4px;
+        }
+
+        .carousel-btn--next .carousel-arrow {
+            transform: rotate(-45deg);
+            margin-right: 4px;
+        }
+
+        .carousel-dots {
+            pointer-events: auto;
+            position: absolute;
+            left: 50%;
+            bottom: clamp(12px, 2vw, 18px);
+            transform: translateX(-50%);
+            display: inline-flex;
+            gap: 8px;
+            padding: 8px 10px;
+            border-radius: 999px;
+            border: 1px solid var(--line);
+            background: rgba(255, 255, 255, .72);
+            backdrop-filter: blur(10px);
+        }
+
+        .carousel-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 999px;
+            border: 1px solid rgba(11, 31, 59, .22);
+            background: rgba(11, 31, 59, .14);
+            cursor: pointer;
+        }
+
+        .carousel-dot[aria-selected="true"] {
+            background: rgba(47, 99, 184, .98);
+            border-color: rgba(47, 99, 184, .40);
+        }
+
+        @media (max-width: 740px) {
+            .carousel-btn {
+                display: none;
+            }
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: var(--r-lg);
+            padding: 16px;
+            box-shadow: 0 10px 22px rgba(11, 31, 59, .06);
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        @media (max-width: 980px) {
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .service-card {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            height: 100%;
+        }
+
+        .service-media {
+            border-radius: var(--r-md);
+            overflow: hidden;
+            border: 1px solid var(--line);
+            background: rgba(47, 99, 184, .04);
+        }
+
+        .service-media img {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16/9;
+            object-fit: cover;
+        }
+
+        .service-meta {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .icon-badge {
+            width: 38px;
+            height: 38px;
+            border-radius: 12px;
+            display: grid;
+            place-items: center;
+            font-weight: 950;
+            font-size: 12px;
+            letter-spacing: .1em;
+            color: #ffffff;
+            background: linear-gradient(135deg, rgba(47, 99, 184, .98), rgba(18, 51, 95, .98));
+            border: 1px solid rgba(11, 31, 59, .10);
+        }
+
+        .text-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 900;
+            color: rgba(47, 99, 184, .98);
+        }
+
+        .text-link::after {
+            content: "→";
+            font-family: var(--mono);
+        }
+
+        .service-card .text-link {
+            margin-top: auto;
+            align-self: flex-start;
+        }
+
+        .quote {
+            display: grid;
+            gap: 10px;
+            padding: 50px;
+        }
+
+        .quote blockquote {
+            margin: 0;
+            padding: 16px;
+            border-radius: var(--r-lg);
+            border: 1px solid var(--line);
+            background: linear-gradient(135deg, rgba(47, 99, 184, .05), rgba(201, 162, 77, .06));
+            box-shadow: 0 10px 22px rgba(11, 31, 59, .06);
+        }
+
+        .quote-text {
+            font-size: 16px;
+            line-height: 1.7;
+            color: white;
+            font-weight: 650;
+        }
+
+        .quote-by {
+            margin-top: 10px;
+            font-weight: 950;
+            color: white;
+            letter-spacing: .02em;
+        }
+
+        .contact-cta {
+            background:
+                radial-gradient(900px 520px at 0% 45%, rgba(47, 99, 184, .10), transparent 60%),
+                radial-gradient(900px 520px at 100% 30%, rgba(201, 162, 77, .12), transparent 60%);
+        }
+
+        .contact-cta-inner {
+            display: grid;
+            grid-template-columns: 1.05fr .95fr;
+            gap: clamp(14px, 2.6vw, 28px);
+            align-items: start;
+        }
+
+        @media (max-width: 980px) {
+            .contact-cta-inner {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .detail-grid {
+            display: grid;
+            gap: 10px;
+            margin-top: 12px;
+        }
+
+        .detail {
+            border: 1px solid var(--line);
+            background: var(--surface);
+            border-radius: 14px;
+            padding: 12px;
+            box-shadow: 0 10px 22px rgba(11, 31, 59, .05);
+        }
+
+        .detail-label {
+            display: block;
+            font-size: 12px;
+            letter-spacing: .14em;
+            text-transform: uppercase;
+            color: rgba(11, 31, 59, .68);
+            font-weight: 900;
+        }
+
+        .detail-value {
+            display: block;
+            margin-top: 6px;
+            font-weight: 850;
+            color: rgba(11, 31, 59, .92);
+        }
+
+        .form {
+            padding: 16px;
+        }
+
+        .form-row {
+            display: grid;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        .label {
+            font-weight: 900;
+            font-size: 14px;
+            color: rgba(11, 31, 59, .92);
+        }
+
+        .input,
+        .textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 14px;
+            border: 1px solid rgba(11, 31, 59, .14);
+            background: #ffffff;
+            color: rgba(11, 31, 59, .92);
+        }
+
+        .form-row--inline {
+            grid-template-columns: 18px 1fr;
+            align-items: start;
+            gap: 10px;
+        }
+
+        .site-footer {
+            border-top: 1px solid var(--line);
+            padding: 20px 0 18px 0;
+            background: #ffffff;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            gap: 16px;
+            align-items: start;
+        }
+
+        @media (max-width: 980px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+        }
+
+        .footer-left {
+            display: grid;
+            gap: 12px;
+        }
+
+        .footer-brand-row {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+
+        .footer-logo {
+            height: 34px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .footer-center {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @media (max-width: 980px) {
+            .footer-center {
+                justify-content: flex-start;
+            }
+        }
+
+        .powered {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: rgba(11, 31, 59, .72);
+            font-size: 12px;
+            font-weight: 800;
+            white-space: nowrap;
+        }
+
+        .powered img {
+            height: 56px;
+            width: auto;
+            opacity: .95;
+        }
+
+        .footer-right {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        @media (max-width: 980px) {
+            .footer-right {
+                justify-content: flex-start;
+            }
+        }
+
+        .footer-links {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        @media (max-width: 740px) {
+            .footer-links {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .footer-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: rgba(11, 31, 59, .92);
+        }
+
+        .footer-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: grid;
+        }
+
+        .footer-list a {
+            color: rgba(11, 31, 59, .82);
+            font-size: 12px;
+        }
+
+        .footer-list li {
+            margin: 1px;
+        }
+
+        .btn-dropdown {
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .testimonial-bg {
+            position: relative;
+            background-image: url("https://q64.9a3.myftpupload.com/wp-content/uploads/2026/03/feedback.webp?auto=format&fit=crop&w=1600&q=80");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+      
+        }
+
+        .testimonial-bg::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg,
+                    rgba(12, 36, 73, 0.85) 0%,
+                    rgba(12, 36, 73, 0.70) 45%,
+                    rgba(12, 36, 73, 0.55) 100%);
+        }
+
+        .testimonial-bg .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        @media (max-width: 768px) {
+            #home .container {
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+        }
+        .transparent-img {
+        opacity: 0.7;
+        }
+
+        /* ===== GLOBAL TRANSITIONS ===== */
+
+        *{
+        transition:
+        background .25s ease,
+        color .25s ease,
+        transform .35s ease,
+        box-shadow .35s ease,
+        opacity .35s ease;
+        }
+
+        /* ===== NAVIGATION HOVER ANIMATION ===== */
+
+        .nav-link{
+        position:relative;
+        }
+
+        .nav-link::after{
+        content:"";
+        position:absolute;
+        left:10px;
+        bottom:4px;
+        width:0;
+        height:2px;
+        background:var(--blue);
+        transition:width .3s ease;
+        }
+
+        .nav-link:hover::after{
+        width:calc(100% - 20px);
+        }
+
+        /* ===== BUTTON HOVER ===== */
+
+        .btn:hover{
+        transform:translateY(-2px);
+        box-shadow:0 10px 24px rgba(11,31,59,.15);
+        }
+
+        /* ===== CARD HOVER EFFECT ===== */
+
+        .card{
+        transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+        }
+
+        .card:hover{
+        transform:translateY(-6px);
+        box-shadow:0 18px 38px rgba(11,31,59,.18);
+        }
+
+        /* ===== IMAGE ZOOM ===== */
+
+        .service-media img{
+        transition:transform .6s ease;
+        }
+
+        .service-card:hover img{
+        transform:scale(1.06);
+        }
+
+        /* ===== HERO FADE ANIMATION ===== */
+
+        .hero-slide{
+        opacity:0;
+        transform:translateY(20px);
+        transition:
+        opacity .8s ease,
+        transform .8s ease;
+        }
+
+        .hero-slide.is-active{
+        opacity:1;
+        transform:translateY(0);
+        }
+
+        /* ===== SCROLL REVEAL ===== */
+
+        .reveal{
+        opacity:0;
+        transform:translateY(40px);
+        transition:
+        opacity .8s cubic-bezier(.2,.65,.3,1),
+        transform .8s cubic-bezier(.2,.65,.3,1);
+        }
+
+        .reveal.visible{
+        opacity:1;
+        transform:none;
+        }
+
+        /* ===== TESTIMONIAL PARALLAX FEEL ===== */
+
+        .testimonial-bg{
+        background-attachment:fixed;
+        }
+
+        /* ===== HEADER SCROLL EFFECT ===== */
+
+        .site-header.scrolled{
+        background:rgba(246,248,252,.96);
+        box-shadow:0 8px 20px rgba(0,0,0,.08);
+        }
+
+        .nav-item--has-dropdown {
+    position: relative;
+}
+
+.dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: none;
+    min-width: 260px;
+    z-index: 1000;
+}
+
+/* Keep dropdown visible while hovering the whole parent */
+.nav-item--has-dropdown:hover .dropdown,
+.nav-item--has-dropdown:focus-within .dropdown {
+    display: block;
+}
+    </style>
+
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header edge" data-header>
+        <div class="container header-inner">
+            <div class="brand">
+                <a class="brand-link" href="/home-page/" aria-label="CorePath Law Home">
+                    <img class="brand-logo"
+                        src="https://corepathlaw.com/wp-content/uploads/2023/11/CP-Law_Color-No-Shadow.png"
+                        alt="CorePath Law logo" />
+                </a>
+            </div>
+
+            <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" data-nav-toggle>
+                <span style="position:absolute;left:-9999px;">Open menu</span>
+                <span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+
+            <nav class="nav" id="primary-nav" aria-label="Primary" data-nav>
+                <ul class="nav-list" role="list">
+                    <li class="nav-item"><a class="nav-link" href="/home-page/">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/about-page/">About</a></li>
+
+                <li class="nav-item nav-item--has-dropdown" data-dropdown>
+                    <button class="nav-link nav-link--button btn-dropdown" type="button" aria-haspopup="true" aria-expanded="false"
+                        data-dropdown-toggle>
+                        Practice Areas <span class="chev" aria-hidden="true"></span>
+                    </button>
+                
+                    <ul class="dropdown" role="list" aria-label="Practice Areas">
+                        <li><a class="dropdown-link" href="/practice-areas-2/">Contracts and Agreements</a></li>
+                        <li><a class="dropdown-link" href="/practice-areas-2/">Corporate Law Support</a></li>
+                        <li><a class="dropdown-link" href="/practice-areas-2/">Regulatory Compliance</a></li>
+                    </ul>
+                </li>
+                    <li class="nav-item"><a class="nav-link" href="/careers-page/">Careers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contact-page/">Contact Us</a></li>
+                </ul>
+
+                <a class="btn btn-primary nav-cta btn-mail" href="#contact">
+                    Send a Message
+                    <span class="btn-icon-mail" aria-hidden="true"></span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section id="home" class="hero hero-carousel edge" data-hero-carousel>
+            <div class="hero-carousel-viewport" data-carousel-viewport>
+                <div class="hero-slide is-active" data-slide
+                    style="--slide-bg:url('https://q64.9a3.myftpupload.com/wp-content/uploads/2026/03/carousel.png?auto=format&fit=crop&w=1800&q=80');">
+                    <div class="hero-slide-inner">
+                        <div class="container hero-grid">
+                            <div>
+                                <div class="hero-kicker">
+                                    <span class="pill">Focused</span>
+                                    <span class="pill">Strategic</span>
+                                    <span class="pill">Compliant</span>
+                                </div>
+
+                                <div class="hero-subline">Corporate counsel for modern businesses</div>
+
+                                <h1 class="h1">Contracts and compliance guidance built for business momentum.</h1>
+
+                                <p class="lead" style="margin-top:10px;">
+                                    At CorePath Law, we support growing companies with practical legal strategy, strong
+                                    commercial agreements, and compliance frameworks that protect operations without
+                                    slowing them down.
+                                </p>
+
+                                <div class="hero-actions">
+                                    <a class="btn btn-primary" href="/about-page/"">
+                                        Learn More <span class="btn-icon" aria-hidden="true">→</span>
+                                    </a>
+                                    <a class="btn btn-ghost" href="#what-we-do">
+                                        What we do <span class="btn-icon" aria-hidden="true">→</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-slide" data-slide
+                    style="--slide-bg:url('https://q64.9a3.myftpupload.com/wp-content/uploads/2026/03/carousel2.jpg?auto=format&fit=crop&w=1800&q=80');">
+                    <div class="hero-slide-inner">
+                        <div class="container hero-grid">
+                            <div>
+                                <div class="hero-kicker">
+                                    <span class="pill">Advisory</span>
+                                    <span class="pill">Contracts</span>
+                                    <span class="pill">Risk</span>
+                                </div>
+
+                                <div class="hero-subline">Strategic legal advisory for enterprise decision-making</div>
+
+                                <h1 class="h1">Clear agreements. Strong governance. Lower business risk.</h1>
+
+                                <p class="lead" style="margin-top:10px;">
+                                    We help leadership teams move faster with contract review, negotiation support,
+                                    internal policy guidance, and business-first legal structure for everyday decisions
+                                    and high-value transactions.
+                                </p>
+
+                                <div class="hero-actions">
+                                    <a class="btn btn-primary" href="#what-we-do">
+                                        Explore Practice Areas <span class="btn-icon" aria-hidden="true">→</span>
+                                    </a>
+                                    <a class="btn btn-ghost" href="/contact-page/">
+                                        Free Consultation <span class="btn-icon" aria-hidden="true">→</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-controls" aria-label="Hero carousel controls">
+                    <button class="carousel-btn carousel-btn--prev" type="button" data-carousel-prev
+                        aria-label="Previous slide">
+                        <span class="carousel-arrow" aria-hidden="true"></span>
+                    </button>
+                    <button class="carousel-btn carousel-btn--next" type="button" data-carousel-next
+                        aria-label="Next slide">
+                        <span class="carousel-arrow" aria-hidden="true"></span>
+                    </button>
+
+                    <div class="carousel-dots" role="tablist" aria-label="Slide indicators" data-carousel-dots></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section edge">
+            <div class="container" style="display:grid; gap: 12px;">
+                <p class="eyebrow">About CorePath Law</p>
+                <h2 class="h2">Corporate counsel designed for clarity, pace, and accountability.</h2>
+                <p class="lead">
+                    We provide structured legal support that strengthens decisions, reduces risk, and keeps your
+                    organization compliant as you scale.
+                </p>
+            </div>
+        </section>
+
+        <section id="what-we-do" class="section section--tint edge">
+            <div class="container">
+                <div style="display:grid; gap: 10px;">
+                    <p class="eyebrow">What we do</p>
+                    <h2 class="h2">Corporate legal support with clear deliverables.</h2>
+                    <p class="lead">Explore our core services built for reliability, speed, and operational confidence.
+                    </p>
+                </div>
+
+                <div class="cards-grid">
+                    <article id="practice-compliance" class="card service-card">
+                        <div class="service-media">
+                            <img class="transparent-img" src="https://q64.9a3.myftpupload.com/wp-content/uploads/2026/03/compliance1.jpg?auto=format&fit=crop&w=1200&q=80"
+                                alt="Professionals reviewing compliance documents and reporting data" loading="lazy"
+                                decoding="async" />
+                        </div>
+                        <div class="service-meta">
+                            <span class="icon-badge" aria-hidden="true">RC</span>
+                            <h3 class="h3" style="margin:0;">Regulatory Compliance</h3>
+                        </div>
+                        <p class="muted">
+                            We help businesses stay ahead of changing regulations, minimize risk, and maintain
+                            operational integrity across industries. Whether you are building internal compliance
+                            frameworks or responding to audits, our guidance is precise, practical, and
+                            business-oriented.
+                        </p>
+                        <ul class="muted">
+                            <li>Policy Development & Review</li>
+                            <li>Risk Assessments</li>
+                            <li>Regulatory Filings & Licensing</li>
+                            <li>Government & Agency Correspondence</li>
+                        </ul>
+                        <a class="text-link" href="/contact-page/">Talk to us about compliance</a>
+                    </article>
+
+                    <article id="practice-contracts" class="card service-card">
+                        <div class="service-media">
+                            <img class="transparent-img" src="https://q64.9a3.myftpupload.com/wp-content/uploads/2026/03/contracts.jpg?auto=format&fit=crop&w=1200&q=80"
+                                alt="Business professionals signing and reviewing contract documents" loading="lazy"
+                                decoding="async" />
+                        </div>
+                        <div class="service-meta">
+                            <span class="icon-badge" aria-hidden="true">CA</span>
+                            <h3 class="h3" style="margin:0;">Contracts & Agreements</h3>
+                        </div>
+                        <p class="muted">
+                            Your contracts should support growth, not create friction. We draft and review commercial
+                            agreements that clearly define obligations, reduce exposure, and align with your business
+                            priorities.
+                        </p>
+                        <ul class="muted">
+                            <li>Contract Drafting & Negotiation</li>
+                            <li>Master Service Agreements (MSAs)</li>
+                            <li>NDAs, Licensing, Partnership & Vendor Agreements</li>
+                            <li>Contract Lifecycle Management & Dispute Avoidance</li>
+                        </ul>
+                        <a class="text-link" href="/contact-page/">Talk to us about contracts</a>
+                    </article>
+
+                    <article id="practice-corporate" class="card service-card">
+                        <div class="service-media">
+                            <img src="https://q64.9a3.myftpupload.com/wp-content/uploads/2026/03/corporate.jpeg?auto=format&fit=crop&w=1200&q=80"
+                                alt="Corporate leadership team in a strategic business meeting" loading="lazy"
+                                decoding="async" />
+                        </div>
+                        <div class="service-meta">
+                            <span class="icon-badge" aria-hidden="true">CL</span>
+                            <h3 class="h3" style="margin:0;">Corporate Law Support</h3>
+                        </div>
+                        <p class="muted">
+                            From startup structuring to ongoing governance, CorePath Law provides end-to-end corporate
+                            legal support tailored to your business stage, leadership priorities, and long-term growth
+                            strategy.
+                        </p>
+                        <ul class="muted">
+                            <li>Entity Formation & Structuring</li>
+                            <li>Corporate Governance & Board Advisory</li>
+                            <li>Shareholder Agreements</li>
+                            <li>Mergers, Acquisitions & Strategic Transactions</li>
+                        </ul>
+                        <a class="text-link" href="/contact-page/">Talk to us about corporate support</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section edge testimonial-bg">
+            <div class="container quote">
+                <p class="eyebrow client-feedback">Client feedback</p>
+                <blockquote>
+                    <p class="quote-text client-feedback">
+                        “Working with CorePath Law has been a game-changer for our business. Their team helped us
+                        tighten our contracts, improve internal compliance, and make faster decisions with greater
+                        confidence across departments.”
+                    </p>
+                    <div class="quote-by client-feedback">By: JASON M., COO, Fintech Startup</div>
+                </blockquote>
+            </div>
+        </section>
+
+        <section id="careers" class="section section--tint edge">
+            <div class="container" style="display:grid; gap: 12px;">
+                <p class="eyebrow">Careers</p>
+                <h2 class="h2">Join a team committed to excellence and precision.</h2>
+                <p class="lead">
+                    Explore future opportunities and help deliver corporate legal support that is strategic, compliant,
+                    and client-focused.
+                </p>
+                <div style="display:flex; gap: 10px; flex-wrap: wrap;">
+                    <a class="btn btn-primary" href="/contact-page/">
+                        Inquire About Roles <span class="btn-icon" aria-hidden="true">→</span>
+                    </a>
+                    <a class="btn btn-ghost" href="/careers-page/" aria-disabled="true">
+                        Careers Page <span class="btn-icon" aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-cta edge">
+            <div class="container contact-cta-inner">
+                <div>
+                    <p class="eyebrow">Contact</p>
+                    <h2 class="h2">Contact us today for a free case evaluation</h2>
+                    <p class="lead">Send a message and we will respond with next steps for an initial discussion.</p>
+
+                    <div class="detail-grid">
+                        <div class="detail">
+                            <span class="detail-label">Location</span>
+                            <span class="detail-value">14205 North Mopac, 5th Floor Austin, TX 78728</span>
+                        </div>
+                        <div class="detail">
+                            <span class="detail-label">Contact</span>
+                            <a class="detail-value" href="mailto:info@corepathlaw.com">info@corepathlaw.com</a>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 12px;">
+                        <a class="btn btn-primary" href="#contact-form">
+                            Free Consultation <span class="btn-icon" aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <form id="contact-form" class="form card" action="#" method="post" aria-label="Send a message form">
+                    <div class="form-row">
+                        <label class="label" for="name">Full name</label>
+                        <input class="input" id="name" name="name" type="text" autocomplete="name"
+                            placeholder="Your name" />
+                    </div>
+
+                    <div class="form-row">
+                        <label class="label" for="email">Email</label>
+                        <input class="input" id="email" name="email" type="email" autocomplete="email"
+                            placeholder="you@company.com" />
+                    </div>
+
+                    <div class="form-row">
+                        <label class="label" for="message">Message</label>
+                        <textarea class="textarea" id="message" name="message" rows="5"
+                            placeholder="Tell us what you need help with"></textarea>
+                    </div>
+
+                    <div class="form-row form-row--inline">
+                        <input id="privacy" name="privacy" type="checkbox" />
+                        <label for="privacy">
+                            I understand my information will be handled according to the privacy policy.
+                        </label>
+                    </div>
+
+                    <button class="btn btn-primary btn-block btn-mail" type="button" data-fake-submit>
+                        Send Message
+                        <span class="btn-icon-mail" aria-hidden="true"></span>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <footer class="site-footer edge">
+            <div class="container footer-grid">
+                <div class="footer-left">
+                    <div class="footer-brand-row">
+                        <div class="small">
+                            <img class="footer-logo"
+                                src="https://corepathlaw.com/wp-content/uploads/2023/11/CP-Law_Color-No-Shadow.png"
+                                alt="CorePath Law logo" />
+                            © 2025 CorePath Law, All Rights Reserved. | <a href="#" aria-disabled="true">Privacy
+                                Policy</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-center">
+                    <div class="powered" aria-label="Powered by OmniSmartMedia">
+                        <span>Powered by:</span>
+                        <img src="https://924group.com/wp-content/uploads/2025/12/OMS-logo-TM.png"
+                            alt="OmniSmartMedia logo" loading="lazy" decoding="async" />
+                    </div>
+                </div>
+
+                <div class="footer-right" aria-label="Footer navigation">
+                    <div class="footer-links">
+                        <div>
+                            <div class="footer-title">Practice Areas</div>
+                            <ul class="footer-list" role="list">
+                                <li><a href="/practice-areas-2/">Contracts and Agreements</a></li>
+                                <li><a href="/practice-areas-2/">Corporate Law Support</a></li>
+                                <li><a href="/practice-areas-2/">Regulatory Compliance</a></li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <div class="footer-title">Company</div>
+                            <ul class="footer-list" role="list">
+                                <li><a href="/home-page/">Home</a></li>
+                                <li><a href="/about-page/"">About</a></li>
+                                <li><a href="/careers-page/">Careers</a></li>
+                                <li><a href="/contact-page/">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        (function () {
+            const nav = document.querySelector("[data-nav]");
+            const toggle = document.querySelector("[data-nav-toggle]");
+            const dropdownHost = document.querySelector("[data-dropdown]");
+            const dropdownToggle = document.querySelector("[data-dropdown-toggle]");
+            const dropdownMenu = dropdownHost ? dropdownHost.querySelector(".dropdown") : null;
+
+            if (toggle && nav) {
+                toggle.addEventListener("click", () => {
+                    const isOpen = nav.classList.toggle("is-open");
+                    toggle.setAttribute("aria-expanded", String(isOpen));
+                });
+
+                nav.addEventListener("click", (e) => {
+                    const t = e.target;
+                    if (!t) return;
+                    const isLink = t.matches("a.nav-link, a.dropdown-link, a.btn");
+                    if (isLink && nav.classList.contains("is-open")) {
+                        nav.classList.remove("is-open");
+                        toggle.setAttribute("aria-expanded", "false");
+                    }
+                });
+            }
+
+            if (dropdownToggle && dropdownMenu) {
+                dropdownToggle.addEventListener("click", () => {
+                    const isMobile = window.matchMedia("(max-width: 980px)").matches;
+                    if (!isMobile) return;
+                    const isOpen = dropdownMenu.classList.toggle("is-open");
+                    dropdownToggle.setAttribute("aria-expanded", String(isOpen));
+                });
+
+                window.addEventListener("resize", () => {
+                    const isMobile = window.matchMedia("(max-width: 980px)").matches;
+                    if (!isMobile && dropdownMenu.classList.contains("is-open")) {
+                        dropdownMenu.classList.remove("is-open");
+                        dropdownToggle.setAttribute("aria-expanded", "false");
+                    }
+                });
+            }
+
+            const fakeSubmit = document.querySelector("[data-fake-submit]");
+            if (fakeSubmit) {
+                fakeSubmit.addEventListener("click", () => {
+                    fakeSubmit.childNodes[0].textContent = "Message Ready to Send ";
+                    fakeSubmit.setAttribute("aria-disabled", "true");
+                });
+            }
+
+            const carouselRoot = document.querySelector("[data-hero-carousel]");
+            if (!carouselRoot) return;
+
+            const slides = Array.from(carouselRoot.querySelectorAll("[data-slide]"));
+            const btnPrev = carouselRoot.querySelector("[data-carousel-prev]");
+            const btnNext = carouselRoot.querySelector("[data-carousel-next]");
+            const dotsHost = carouselRoot.querySelector("[data-carousel-dots]");
+
+            if (!slides.length || !dotsHost) return;
+
+            let index = Math.max(0, slides.findIndex(s => s.classList.contains("is-active")));
+            if (index === -1) index = 0;
+
+            function setActive(nextIndex) {
+                const total = slides.length;
+                index = (nextIndex + total) % total;
+
+                slides.forEach((s, i) => s.classList.toggle("is-active", i === index));
+
+                const dots = Array.from(dotsHost.querySelectorAll(".carousel-dot"));
+                dots.forEach((d, i) => d.setAttribute("aria-selected", String(i === index)));
+            }
+
+            function buildDots() {
+                dotsHost.innerHTML = "";
+                slides.forEach((_, i) => {
+                    const b = document.createElement("button");
+                    b.type = "button";
+                    b.className = "carousel-dot";
+                    b.setAttribute("role", "tab");
+                    b.setAttribute("aria-label", `Go to slide ${i + 1}`);
+                    b.setAttribute("aria-selected", String(i === index));
+                    b.addEventListener("click", () => setActive(i));
+                    dotsHost.appendChild(b);
+                });
+            }
+
+            buildDots();
+            setActive(index);
+
+            if (btnPrev) btnPrev.addEventListener("click", () => setActive(index - 1));
+            if (btnNext) btnNext.addEventListener("click", () => setActive(index + 1));
+
+            carouselRoot.addEventListener("keydown", (e) => {
+                if (e.key === "ArrowLeft") setActive(index - 1);
+                if (e.key === "ArrowRight") setActive(index + 1);
+            });
+        })();
+
+
+        /* ===== SCROLL REVEAL ===== */
+
+            const revealElements = document.querySelectorAll(
+                ".card,.hero-grid,.quote,section .container"
+            );
+
+            const revealObserver = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                    }
+                });
+            }, {
+                threshold: .15
+            });
+
+            revealElements.forEach(el => {
+                el.classList.add("reveal");
+                revealObserver.observe(el);
+            });
+
+
+            /* ===== HEADER SCROLL EFFECT ===== */
+
+            const header = document.querySelector(".site-header");
+
+            window.addEventListener("scroll", () => {
+                if (window.scrollY > 40) {
+                    header.classList.add("scrolled");
+                } else {
+                    header.classList.remove("scrolled");
+                }
+            });
+    </script>
+</body>
+
+</html>
